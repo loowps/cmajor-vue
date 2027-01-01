@@ -3,3 +3,4 @@ strictDepBuilds: true
 allowBuilds:
   '@parcel/watcher': true
 minimumReleaseAge: 1440
+pmOnFail: error
